@@ -1,23 +1,102 @@
-# Qwirty
+# Qwirty E-Commerce Website
 
-We've now covered the basics of HTML and CSS. Let's put it all together! In this review activity, you will be recreating a standard e-commerce site. You can visit [the live Qwirty demo](https://fsa-qwirty.netlify.app/) to see the end goal. Get as close as you can!
+A modern, responsive e-commerce website built with HTML, CSS, and JavaScript. This project recreates the [Qwirty demo site](https://fsa-qwirty.netlify.app/) with clean, modern design and interactive features.
 
-## Instructions
+## 🌟 Features
 
-1. Create a new repository under your GitHub account using this one as a template.
-2. Open the cloned repository in VS Code.
-3. Build!
+- **Responsive Design**: Fully responsive layout that works on desktop, tablet, and mobile devices
+- **Modern UI**: Clean, professional design with smooth animations and hover effects
+- **Interactive Elements**: Dynamic product loading, search functionality, and cart interactions
+- **Modular Architecture**: Well-organized CSS and JavaScript files for maintainability
+- **Performance Optimized**: Loading skeletons, smooth animations, and optimized images
 
-## Tips
+## 🏗️ Structure
 
-While you are free to tackle this however you'd like, here are some tips:
+```
+qwirty/
+├── index.html          # Main HTML file
+├── css/
+│   ├── reset.css       # CSS reset for consistent styling
+│   ├── header.css      # Header and navigation styles
+│   ├── main.css        # Global styles and utilities
+│   ├── products.css    # Product grid and card styles
+│   └── footer.css      # Footer section styles
+├── js/
+│   └── main.js         # JavaScript functionality
+└── README.md           # Project documentation
+```
 
-- Break the website down into smaller components and focus on completing each component.
-- Use separate css files for each component to stay organized.
-- Use a combination of flex and grid to arrange the elements on the page.
-- Make frequent commits as you work.
-- As a last resort, you can always inspect the live demo. However, try to build as much as you can from scratch first!
+## 🎨 Design Features
 
-## Submission
+### Header
+- Sticky navigation with top links and account actions
+- Centered logo with prominent branding
+- Search bar with icon button
+- Promotional banner
+- Category navigation menu
 
-On Canvas, submit a link to your public GitHub repository.
+### Main Content
+- Responsive product grid layout
+- Product cards with hover effects
+- Loading skeleton animations
+- Dynamic content rendering
+
+### Footer
+- Multi-column layout with organized links
+- Customer care, sales, and about us sections
+- Responsive design for mobile devices
+
+## 🚀 Technologies Used
+
+- **HTML5**: Semantic markup and structure
+- **CSS3**: 
+  - Flexbox and Grid for layouts
+  - CSS custom properties and transitions
+  - Responsive design with media queries
+  - Modern styling techniques
+- **JavaScript (ES6+)**:
+  - Dynamic DOM manipulation
+  - Event handling and user interactions
+  - Search functionality
+  - Shopping cart simulation
+
+## 📱 Responsive Breakpoints
+
+- **Desktop**: 1200px and above
+- **Tablet**: 768px - 1199px
+- **Mobile**: 767px and below
+
+## 🛠️ Getting Started
+
+1. Clone this repository
+2. Open `index.html` in your web browser
+3. Or serve it with a local development server for best results
+
+## 💡 Key Implementation Details
+
+- **Component-based CSS**: Each major section has its own CSS file for better organization
+- **Progressive Enhancement**: Works without JavaScript, enhanced with JS features
+- **Accessibility**: Semantic HTML, proper ARIA labels, and keyboard navigation support
+- **Performance**: Optimized images, lazy loading preparation, and efficient animations
+
+## 🎯 Future Enhancements
+
+- Add a functional shopping cart with local storage
+- Implement product filtering and sorting
+- Add product detail pages
+- Integrate with a backend API
+- Add user authentication
+- Implement checkout process
+
+## 📝 Development Process
+
+This project was built following best practices:
+- Frequent commits with descriptive messages
+- Component-based architecture
+- Mobile-first responsive design
+- Progressive enhancement approach
+- Clean, maintainable code structure
+
+---
+
+Built as part of a web development coursework project, demonstrating modern HTML, CSS, and JavaScript skills.

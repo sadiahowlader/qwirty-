@@ -128,13 +128,33 @@ const searchButton = document.querySelector('.search-bar button');
 document.addEventListener('DOMContentLoaded', function() {
     showLoadingSkeletons();
     
-    // Simulate loading delay
+    // Simulate loading delay for better UX demonstration
     setTimeout(() => {
         renderProducts(products);
+        initializeAnimations();
     }, 1500);
     
     setupEventListeners();
 });
+
+// Initialize animations and interactive features
+function initializeAnimations() {
+    // Add stagger animation to product cards
+    const productCards = document.querySelectorAll('.product-card');
+    productCards.forEach((card, index) => {
+        card.style.opacity = '0';
+        card.style.transform = 'translateY(30px)';
+        
+        setTimeout(() => {
+            card.style.transition = 'all 0.6s cubic-bezier(0.4, 0, 0.2, 1)';
+            card.style.opacity = '1';
+            card.style.transform = 'translateY(0)';
+        }, index * 80);
+    });
+    
+    // Add scroll-triggered animations
+    setupScrollAnimations();
+}
 
 // Show loading skeletons
 function showLoadingSkeletons() {
@@ -245,6 +265,9 @@ function setupEventListeners() {
         }
     });
     
+    // Add easter eggs and enhanced interactions
+    addEasterEggs();
+    
     // Mobile menu toggle (if you want to add mobile menu later)
     // const mobileMenuToggle = document.querySelector('.mobile-menu-toggle');
     // if (mobileMenuToggle) {
@@ -293,19 +316,6 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     });
 });
 
-// Add some interactive effects
-document.addEventListener('mouseover', function(e) {
-    if (e.target.classList.contains('product-card')) {
-        e.target.style.transform = 'translateY(-4px)';
-    }
-});
-
-document.addEventListener('mouseout', function(e) {
-    if (e.target.classList.contains('product-card')) {
-        e.target.style.transform = 'translateY(0)';
-    }
-});
-
 // Performance: Lazy loading for images
 if ('IntersectionObserver' in window) {
     const imageObserver = new IntersectionObserver((entries, observer) => {
@@ -323,4 +333,60 @@ if ('IntersectionObserver' in window) {
     // document.querySelectorAll('img[data-src]').forEach(img => {
     //     imageObserver.observe(img);
     // });
+}
+
+// Setup scroll-triggered animations
+function setupScrollAnimations() {
+    if ('IntersectionObserver' in window) {
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+        
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+        
+        // Observe footer sections for animation
+        document.querySelectorAll('.footer-section').forEach(section => {
+            section.style.opacity = '0';
+            section.style.transform = 'translateY(20px)';
+            section.style.transition = 'all 0.6s ease';
+            observer.observe(section);
+        });
+    }
+}
+
+// Add some easter eggs and enhanced interactions
+function addEasterEggs() {
+    // Logo click animation
+    const logo = document.querySelector('.logo h1');
+    if (logo) {
+        logo.addEventListener('click', function() {
+            this.style.transform = 'scale(1.1)';
+            this.style.transition = 'transform 0.3s ease';
+            setTimeout(() => {
+                this.style.transform = 'scale(1)';
+            }, 300);
+        });
+    }
+    
+    // Search bar focus effects
+    const searchInput = document.querySelector('.search-bar input');
+    if (searchInput) {
+        searchInput.addEventListener('focus', function() {
+            this.parentElement.style.transform = 'scale(1.02)';
+            this.parentElement.style.transition = 'transform 0.2s ease';
+        });
+        
+        searchInput.addEventListener('blur', function() {
+            this.parentElement.style.transform = 'scale(1)';
+        });
+    }
 }
