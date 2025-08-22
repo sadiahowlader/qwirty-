@@ -4,87 +4,115 @@
 const products = [
     {
         id: 1,
-        name: "Premium Wireless Headphones",
+        name: "Product Name",
         description: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Vel, corporis laboriosam nihil tempore esse, veniam sit vitae beatae natus debitis quae cumque sequi. Architecto dolore laudantium ad provident assumenda quae!",
         price: 27.99,
         image: "https://picsum.photos/250/300?random=1"
     },
     {
         id: 2,
-        name: "Smart Fitness Tracker",
+        name: "Product Name",
         description: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Vel, corporis laboriosam nihil tempore esse, veniam sit vitae beatae natus debitis quae cumque sequi. Architecto dolore laudantium ad provident assumenda quae!",
         price: 27.99,
         image: "https://picsum.photos/250/300?random=2"
     },
     {
         id: 3,
-        name: "Portable Phone Charger",
+        name: "Product Name",
         description: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Vel, corporis laboriosam nihil tempore esse, veniam sit vitae beatae natus debitis quae cumque sequi. Architecto dolore laudantium ad provident assumenda quae!",
         price: 27.99,
         image: "https://picsum.photos/250/300?random=3"
     },
     {
         id: 4,
-        name: "Ergonomic Office Chair",
+        name: "Product Name",
         description: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Vel, corporis laboriosam nihil tempore esse, veniam sit vitae beatae natus debitis quae cumque sequi. Architecto dolore laudantium ad provident assumenda quae!",
         price: 27.99,
         image: "https://picsum.photos/250/300?random=4"
     },
     {
         id: 5,
-        name: "LED Desk Lamp",
+        name: "Product Name",
         description: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Vel, corporis laboriosam nihil tempore esse, veniam sit vitae beatae natus debitis quae cumque sequi. Architecto dolore laudantium ad provident assumenda quae!",
         price: 27.99,
         image: "https://picsum.photos/250/300?random=5"
     },
     {
         id: 6,
-        name: "Bluetooth Speaker",
+        name: "Product Name",
         description: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Vel, corporis laboriosam nihil tempore esse, veniam sit vitae beatae natus debitis quae cumque sequi. Architecto dolore laudantium ad provident assumenda quae!",
         price: 27.99,
         image: "https://picsum.photos/250/300?random=6"
     },
     {
         id: 7,
-        name: "Wireless Mouse",
+        name: "Product Name",
         description: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Vel, corporis laboriosam nihil tempore esse, veniam sit vitae beatae natus debitis quae cumque sequi. Architecto dolore laudantium ad provident assumenda quae!",
         price: 27.99,
         image: "https://picsum.photos/250/300?random=7"
     },
     {
         id: 8,
-        name: "Coffee Maker",
+        name: "Product Name",
         description: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Vel, corporis laboriosam nihil tempore esse, veniam sit vitae beatae natus debitis quae cumque sequi. Architecto dolore laudantium ad provident assumenda quae!",
         price: 27.99,
         image: "https://picsum.photos/250/300?random=8"
     },
     {
         id: 9,
-        name: "Yoga Mat",
+        name: "Product Name",
         description: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Vel, corporis laboriosam nihil tempore esse, veniam sit vitae beatae natus debitis quae cumque sequi. Architecto dolore laudantium ad provident assumenda quae!",
         price: 27.99,
         image: "https://picsum.photos/250/300?random=9"
     },
     {
         id: 10,
-        name: "Reading Glasses",
+        name: "Product Name",
         description: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Vel, corporis laboriosam nihil tempore esse, veniam sit vitae beatae natus debitis quae cumque sequi. Architecto dolore laudantium ad provident assumenda quae!",
         price: 27.99,
         image: "https://picsum.photos/250/300?random=10"
     },
     {
         id: 11,
-        name: "Water Bottle",
+        name: "Product Name",
         description: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Vel, corporis laboriosam nihil tempore esse, veniam sit vitae beatae natus debitis quae cumque sequi. Architecto dolore laudantium ad provident assumenda quae!",
         price: 27.99,
         image: "https://picsum.photos/250/300?random=11"
     },
     {
         id: 12,
-        name: "Plant Pot",
+        name: "Product Name",
         description: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Vel, corporis laboriosam nihil tempore esse, veniam sit vitae beatae natus debitis quae cumque sequi. Architecto dolore laudantium ad provident assumenda quae!",
         price: 27.99,
         image: "https://picsum.photos/250/300?random=12"
+    },
+    {
+        id: 13,
+        name: "Product Name",
+        description: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Vel, corporis laboriosam nihil tempore esse, veniam sit vitae beatae natus debitis quae cumque sequi. Architecto dolore laudantium ad provident assumenda quae!",
+        price: 27.99,
+        image: "https://picsum.photos/250/300?random=13"
+    },
+    {
+        id: 14,
+        name: "Product Name",
+        description: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Vel, corporis laboriosam nihil tempore esse, veniam sit vitae beatae natus debitis quae cumque sequi. Architecto dolore laudantium ad provident assumenda quae!",
+        price: 27.99,
+        image: "https://picsum.photos/250/300?random=14"
+    },
+    {
+        id: 15,
+        name: "Product Name",
+        description: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Vel, corporis laboriosam nihil tempore esse, veniam sit vitae beatae natus debitis quae cumque sequi. Architecto dolore laudantium ad provident assumenda quae!",
+        price: 27.99,
+        image: "https://picsum.photos/250/300?random=15"
+    },
+    {
+        id: 16,
+        name: "Product Name",
+        description: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Vel, corporis laboriosam nihil tempore esse, veniam sit vitae beatae natus debitis quae cumque sequi. Architecto dolore laudantium ad provident assumenda quae!",
+        price: 27.99,
+        image: "https://picsum.photos/250/300?random=16"
     }
 ];
 
@@ -110,7 +138,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
 // Show loading skeletons
 function showLoadingSkeletons() {
-    const skeletonHTML = Array(12).fill().map(() => `
+    const skeletonHTML = Array(16).fill().map(() => `
         <div class="product-skeleton">
             <div class="skeleton-image"></div>
             <div class="skeleton-content">
